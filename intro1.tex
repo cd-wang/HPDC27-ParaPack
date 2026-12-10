@@ -1,0 +1,23 @@
+\section{Introduction}\label{sec:introduction}
+
+%ZNS is attracting wide attention \cite{FS:ScaleLFS:FAST-2025}.
+
+
+Today, there are diverse ways to organize and manage data, such as SQL or NoSQL databases and 
+specialized service frameworks (e.g., mail server). These systems are mainly built on top of a kernel file system 
+to relieve them from low-level `grunt work' such as hardware portability and space management.
+In them,
+%today's data management systems,
+it is common that multiple synchronization requests are concurrently issued 
+to persistently store data through an {\tt fsync} or {\tt fdatasync} system call (syscall) that the underlying file system provides.
+%In many production environments, users 
+As a result, a scalable  {\tt fsync} is of high importance in real production environments.
+
+Meanwhile, manufacturers are shipping 
+Zoned Namespace (ZNS) solid-state drives (SSDs) \cite{ZNS:spec} to the market
+and enterprise giants have deployed them for data management.
+In a ZNS SSD, the storage space is divided into fixed-size {\em zones} that must be written sequentially, i.e., in an append-only fashion.
+Unlike traditional SSDs that hide the complexity of internal management,
+%in which the flash translation layer (FTL) is responsible for internal management
+ZNS  SSD delegates the control logic 
+% are being deployed for data management.
