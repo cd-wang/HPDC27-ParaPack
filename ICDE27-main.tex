@@ -1,40 +1,66 @@
-% English r27, synchronized to Chinese r27. Compile with pdfLaTeX.
-\documentclass[conference,10pt,letterpaper]{IEEEtran}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{courier}
-\usepackage{graphicx,booktabs,tabularx,array,url,amsmath,microtype}
-\usepackage[hidelinks]{hyperref}
-\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
-\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
-\setlength{\emergencystretch}{1.5em}
-\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
-\setlength{\dbltextfloatsep}{12pt plus 2pt minus 2pt}
-\setlength{\floatsep}{10pt plus 2pt minus 2pt}
-\setlength{\dblfloatsep}{10pt plus 2pt minus 2pt}
-\renewcommand{\topfraction}{0.9}
-\renewcommand{\bottomfraction}{0.85}
-\renewcommand{\textfraction}{0.1}
-\renewcommand{\floatpagefraction}{0.8}
-\renewcommand{\dbltopfraction}{0.9}
-\renewcommand{\dblfloatpagefraction}{0.8}
-\setcounter{topnumber}{3}
-\setcounter{bottomnumber}{2}
-\setcounter{totalnumber}{4}
-\setcounter{dbltopnumber}{3}
-\makeatletter
-\setlength{\@fptop}{0pt}
-\setlength{\@fpsep}{12pt}
-\setlength{\@fpbot}{0pt plus 1fil}
-\makeatother
-\hypersetup{pdftitle={Z-ParaPack: Packing File Updates and Parallelizing Appends on ZNS SSDs},pdfauthor={Anonymous Authors}}
-\title{Z-ParaPack: Packing File Updates and Parallelizing Appends on ZNS SSDs}
-\author{\IEEEauthorblockN{Anonymous Authors}}
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
 \begin{document}
+
+\title{Z-ParaPack: Packing File Updates and Parallelizing Appends on ZNS SSDs}
+
+\author{\IEEEauthorblockN{1\textsuperscript{st} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{2\textsuperscript{nd} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{3\textsuperscript{rd} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{4\textsuperscript{th} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{5\textsuperscript{th} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{6\textsuperscript{th} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+}
+
 \maketitle
-\pagestyle{plain}
-\thispagestyle{plain}
-\input{./abstract}
+
+\begin{abstract}
+hello world
+\end{abstract}
+
+\begin{IEEEkeywords}
+ZNS SSD, sync
+\end{IEEEkeywords}
+
+\iffalse
 \input{./introduction}
 \input{./motivation}
 \input{./design}
@@ -46,6 +72,9 @@ OpenAI Codex assisted experiment automation, evidence organization, drafting, an
 % Keep the bibliography heading with its entries in the final right column.
 %\newpage
 %\input{references}
+\fi
 \bibliographystyle{IEEEtran}
-\bibliography{refer}
+\bibliography{refer} 
+
+ 
 \end{document}
